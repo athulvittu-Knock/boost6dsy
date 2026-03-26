@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/css/bootstrap.min.css">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.0/umd/popper.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.0/js/bootstrap.min.js"></script>
+    <title>Document</title>
+</head>
+
+<body>
+
+    <div class="container col-md-5 bg-light">
+        <div class="card p-4 shadow-sm">
+            <h3 class="text-center my-4">Bakery Feedback</h3>
+            <div class="form-group">
+                <label for="nme">Name</label>
+                <input type="text" name="Name" class="form-control" id="nme" placeholder="Enter Your Name">
+            </div>
+            <div class="form-group">
+                <label for="nme">Email</label>
+                <input type="email" name="Name" class="form-control" id="nme" placeholder="Enter Your Email">
+            </div>
+            <div class="form-group">
+                <label for="Feedback">Feedback Message</label>
+                <textarea name="" class="form-control" rows="5" id="Feedback"></textarea>
+            </div>
+                    <label class="form-label d-block">Preferred Contact</label>
+                <div class="form-check-inline">
+                    <input class="form-check-input" type="radio" name="contact" id="email">
+                    <label class="form-check-label" for="email">Email</label>
+                </div>
+
+                <div class="form-check-inline">
+                    <input class="form-check-input" type="radio" name="contact" id="phone">
+                    <label class="form-check-label" for="phone">Phone</label>
+                
+                </div>
+            
+            <div class="form-group">
+                <label for="rnge">Satisfaction level (1-10)</label>
+                <input type="range" class="form-control" id="rnge" min="1" max="10">
+            </div>
+            <div class="form-group">
+                <label for="sel1">Choose the order</label>
+                <select name="" id="sel1" class="form-control">
+                    <option value="" selected disabled>Choose a food Item</option>
+                    <option value="">Cake</option>
+                    <option value="">Cookies</option>
+                    <option value="">Pastries</option>
+                </select>
+            </div>
+            <div>
+                <button type="submit" class=" btn btn-primary d-block mx-auto">Submit</button>
+            </div>
+
+
+        </div>
+</body>
+
+</html>
